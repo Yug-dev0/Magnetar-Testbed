@@ -1,0 +1,13 @@
+{
+  "name": "test",
+  "author": "Yug Patel <yug.dev04@gmail.com> (https://github.com/Yug-dev0)",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
